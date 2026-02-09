@@ -24,15 +24,15 @@ _sym_db = _symbol_database.Default()
 
 
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x0finterview.proto\x12\tinterview\"\x1a\n\nVideoFrame\x12\x0c\n\x04\x64\x61ta\x18\x01 \x01(\x0c\x32Q\n\x10InterviewService\x12=\n\tVideoChat\x12\x15.interview.VideoFrame\x1a\x15.interview.VideoFrame(\x01\x30\x01\x62\x06proto3')
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x0finterview.proto\"0\n\nVideoFrame\x12\x0c\n\x04\x64\x61ta\x18\x01 \x01(\x0c\x12\x14\n\x0ctimestamp_ns\x18\x02 \x01(\x03\x32=\n\x10InterviewService\x12)\n\tVideoChat\x12\x0b.VideoFrame\x1a\x0b.VideoFrame(\x01\x30\x01\x62\x06proto3')
 
 _globals = globals()
 _builder.BuildMessageAndEnumDescriptors(DESCRIPTOR, _globals)
 _builder.BuildTopDescriptorsAndMessages(DESCRIPTOR, 'interview_pb2', _globals)
 if not _descriptor._USE_C_DESCRIPTORS:
   DESCRIPTOR._loaded_options = None
-  _globals['_VIDEOFRAME']._serialized_start=30
-  _globals['_VIDEOFRAME']._serialized_end=56
-  _globals['_INTERVIEWSERVICE']._serialized_start=58
-  _globals['_INTERVIEWSERVICE']._serialized_end=139
+  _globals['_VIDEOFRAME']._serialized_start=19
+  _globals['_VIDEOFRAME']._serialized_end=67
+  _globals['_INTERVIEWSERVICE']._serialized_start=69
+  _globals['_INTERVIEWSERVICE']._serialized_end=130
 # @@protoc_insertion_point(module_scope)

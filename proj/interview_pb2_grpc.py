@@ -35,7 +35,7 @@ class InterviewServiceStub(object):
             channel: A grpc.Channel.
         """
         self.VideoChat = channel.stream_stream(
-                '/interview.InterviewService/VideoChat',
+                '/InterviewService/VideoChat',
                 request_serializer=interview__pb2.VideoFrame.SerializeToString,
                 response_deserializer=interview__pb2.VideoFrame.FromString,
                 _registered_method=True)
@@ -60,9 +60,9 @@ def add_InterviewServiceServicer_to_server(servicer, server):
             ),
     }
     generic_handler = grpc.method_handlers_generic_handler(
-            'interview.InterviewService', rpc_method_handlers)
+            'InterviewService', rpc_method_handlers)
     server.add_generic_rpc_handlers((generic_handler,))
-    server.add_registered_method_handlers('interview.InterviewService', rpc_method_handlers)
+    server.add_registered_method_handlers('InterviewService', rpc_method_handlers)
 
 
  # This class is part of an EXPERIMENTAL API.
@@ -83,7 +83,7 @@ class InterviewService(object):
         return grpc.experimental.stream_stream(
             request_iterator,
             target,
-            '/interview.InterviewService/VideoChat',
+            '/InterviewService/VideoChat',
             interview__pb2.VideoFrame.SerializeToString,
             interview__pb2.VideoFrame.FromString,
             options,
