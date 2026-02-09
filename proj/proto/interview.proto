@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package interview;
+
+service InterviewService {
+  rpc VideoChat (stream VideoFrame) returns (stream VideoFrame);
+}
+
+message VideoFrame {
+  bytes data = 1;
+}
